@@ -5,10 +5,10 @@ WORKDIR /app
 ENV PYTHONUNBUFFERED=1
 ENV PIP_NO_CACHE_DIR=1
 
-COPY requirements-bot.txt .
+COPY requirements.txt .
 
 RUN pip install --no-cache-dir -r requirements-bot.txt
 
-COPY bot.py .
+COPY main.py .
 
-CMD ["python", "bot.py"]
+CMD ["python", "main.py"]
